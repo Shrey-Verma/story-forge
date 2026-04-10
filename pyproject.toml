@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "storyforge"
+version = "0.1.0"
+description = "A multi-agent bedtime story generator for ages 5-10"
+readme = "README.md"
+packages = [{include = "storyforge", from = "backend"}]
+
+[tool.poetry.dependencies]
+python = "^3.10"
+openai = "^1.0"
+flask = "^3.0"
+python-dotenv = "^1.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

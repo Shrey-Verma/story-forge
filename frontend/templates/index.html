@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryForge — Bedtime Story Generator</title>
+    <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+<header class="app-header">
+    <h1 class="logo">StoryForge</h1>
+    <p class="subtitle">Your AI Bedtime Story Companion</p>
+</header>
+
+<main>
+    <!-- Input -->
+    <section id="input-section" class="card">
+        <label for="story-input" class="input-label">
+            What kind of story would you like to hear?
+        </label>
+        <textarea
+            id="story-input"
+            rows="3"
+            placeholder="A story about a brave little mouse who dreams of becoming a knight..."
+        ></textarea>
+        <div class="input-actions">
+            <button id="generate-btn" class="btn btn-primary">Generate Story</button>
+        </div>
+        <div class="suggestions">
+            <span>Try:</span>
+            <button class="suggestion"
+                data-text="A story about a girl named Alice and her best friend Bob, who happens to be a cat">
+                Alice &amp; her cat Bob
+            </button>
+            <button class="suggestion"
+                data-text="A funny story about a dragon who can't breathe fire">
+                Dragon who can't breathe fire
+            </button>
+            <button class="suggestion"
+                data-text="A mystery about who stole the moon from the night sky">
+                Who stole the moon?
+            </button>
+        </div>
+    </section>
+
+    <!-- Pipeline progress -->
+    <section id="pipeline-section" class="hidden"></section>
+
+    <!-- Story display -->
+    <section id="story-section" class="hidden"></section>
+
+    <!-- Feedback -->
+    <section id="feedback-section" class="card hidden">
+        <label for="feedback-input" class="input-label">Want changes to the story?</label>
+        <div class="feedback-row">
+            <input
+                id="feedback-input"
+                type="text"
+                placeholder="Make it funnier… Add a dragon… Change the ending…"
+            />
+            <button id="revise-btn" class="btn btn-secondary">Revise</button>
+        </div>
+        <button id="new-story-btn" class="btn btn-outline">Tell a New Story</button>
+    </section>
+</main>
+
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
